@@ -1,0 +1,7 @@
+Model,Pipeline,R2_mean,R2_std,RMSE_mean,RMSE_std
+Linear Regression,Before,0.8477,0.0213,54.6979,2.933
+Linear Regression,After,0.8572,0.0175,52.9951,2.4462
+KNN (k=5),Before,0.872,0.0136,50.2561,3.1552
+KNN (k=5),After,0.8853,0.0127,47.5284,2.5586
+Random Forest,Before,0.9044,0.0121,43.3879,2.7806
+Random Forest,After,0.9056,0.0127,43.1113,2.8944

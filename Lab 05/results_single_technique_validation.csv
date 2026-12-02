@@ -1,0 +1,28 @@
+Model,Technique,Val_RMSE,Base_RMSE,RMSE_change_pct,Val_R2
+Linear Regression,City-median imputation,53.9245,53.8043,0.2234,0.8584
+Linear Regression,Time-aware fill (last 3 days) + city median,53.8943,53.8043,0.1673,0.8585
+Linear Regression,Missing-value indicator flags,53.0029,53.8043,-1.4895,0.8632
+Linear Regression,Outlier capping (1%-99%),57.51,53.8043,6.8874,0.8389
+Linear Regression,Log transform of features,75.0533,53.8043,39.4932,0.7256
+Linear Regression,"Date features (month, weekday)",53.7332,53.8043,-0.1321,0.8594
+Linear Regression,City one-hot encoding,52.2958,53.8043,-2.8037,0.8668
+Linear Regression,Standard scaling,53.8043,53.8043,0.0,0.859
+Linear Regression,Drop Xylene (62% missing),53.8118,53.8043,0.0139,0.859
+KNN (k=5),City-median imputation,52.1281,52.3793,-0.4795,0.8676
+KNN (k=5),Time-aware fill (last 3 days) + city median,50.538,52.3793,-3.5154,0.8756
+KNN (k=5),Missing-value indicator flags,52.3006,52.3793,-0.1502,0.8668
+KNN (k=5),Outlier capping (1%-99%),53.9828,52.3793,3.0614,0.8581
+KNN (k=5),Log transform of features,50.2661,52.3793,-4.0344,0.8769
+KNN (k=5),"Date features (month, weekday)",52.5366,52.3793,0.3003,0.8656
+KNN (k=5),City one-hot encoding,52.3296,52.3793,-0.095,0.8666
+KNN (k=5),Standard scaling,48.447,52.3793,-7.5073,0.8857
+KNN (k=5),Drop Xylene (62% missing),52.7843,52.3793,0.7731,0.8643
+Random Forest,City-median imputation,48.0596,47.6363,0.8885,0.8875
+Random Forest,Time-aware fill (last 3 days) + city median,48.0345,47.6363,0.8359,0.8876
+Random Forest,Missing-value indicator flags,47.8621,47.6363,0.474,0.8884
+Random Forest,Outlier capping (1%-99%),48.1279,47.6363,1.032,0.8872
+Random Forest,Log transform of features,47.8642,47.6363,0.4783,0.8884
+Random Forest,"Date features (month, weekday)",47.6149,47.6363,-0.045,0.8896
+Random Forest,City one-hot encoding,47.2467,47.6363,-0.8179,0.8913
+Random Forest,Standard scaling,47.6327,47.6363,-0.0077,0.8895
+Random Forest,Drop Xylene (62% missing),47.4164,47.6363,-0.4617,0.8905
